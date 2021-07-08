@@ -1,1 +1,1 @@
-Permission to place a banner whatever you want: `khanx.placebanner`
+Permission to place a banner wherever you want: `khanx.placebanner`
